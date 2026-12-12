@@ -5,7 +5,7 @@
    · Archivos estáticos: caché primero + actualización en segundo plano.
    · POST/PUT/DELETE y otros orígenes: no se tocan (la cola offline de la app se encarga). */
 
-const CACHE_VERSION = "taskion-v2";   // ← cambia este número cuando publiques una versión nueva
+const CACHE_VERSION = "taskion-v3-18a4f27f";   // la compilación le añade sola un código único (taskion-v3-xxxxxxxx)
 
 const CORE = ["./", "./index.html", "./app.js", "./config.js", "./manifest.json"];
 const OPTIONAL = [
